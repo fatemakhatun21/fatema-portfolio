@@ -9,9 +9,9 @@ export const personalInfo = {
   linkedin: "https://www.linkedin.com/in/fatema-khatun21/",
   profileImage: "/profile.png",
   resume: {
-    viewUrl: "/Updated_Updated_Resume.pdf",
-    downloadUrl: "/Updated_Updated_Resume.pdf",
-    downloadFilename: "Mst_Fatema_Khatun_Updated_Updated_Resume.pdf",
+    viewUrl: "/resume.pdf",
+    downloadUrl: "/resume.pdf",
+    downloadFilename: "Mst_Fatema_Khatun_resume.pdf",
   },
   availability: "Available for Projects & Internships",
   hobbies: [
